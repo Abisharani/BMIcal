@@ -1,0 +1,134 @@
+
+.bmi-container {
+  width: 380px;
+  max-width: 100%;
+  padding: 30px;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.bmi-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.bmi-icon {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.bmi-header h1 {
+  color: #4338ca;
+  font-size: 28px;
+}
+
+.bmi-header p {
+  color: #777;
+  margin-top: 8px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #6366f1;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+}
+
+.button-group button {
+  flex: 1;
+  padding: 13px 8px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.calculate-btn {
+  background: #6366f1;
+  color: white;
+}
+
+.calculate-btn:hover {
+  background: #4338ca;
+}
+
+.reset-btn {
+  background: #e5e7eb;
+  color: #333;
+}
+
+.reset-btn:hover {
+  background: #d1d5db;
+}
+
+.message {
+  text-align: center;
+  margin-top: 20px;
+  color: #555;
+  font-size: 14px;
+}
+
+.result {
+  margin-top: 22px;
+  padding: 20px;
+  background: #eef2ff;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.result p {
+  color: #555;
+}
+
+.result h2 {
+  font-size: 42px;
+  color: #4338ca;
+  margin: 10px 0;
+}
+
+.result .result-note {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #999;
+  font-size: 12px;
+}
+
+@media (max-width: 450px) {
+  .bmi-container {
+    padding: 22px;
+  }
+
+  .bmi-header h1 {
+    font-size: 24px;
+  }
+}
